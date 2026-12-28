@@ -4,9 +4,9 @@
 
 Nothing broke here. We wrote it down because next time we may not notice in time.
 
-**Date:** Monday, 2 November
-**Written by:** Marketing
-**Is it fixed?** Yes
+- **Date:** Monday, 2 November
+- **Written by:** Marketing
+- **Is it fixed?** Yes
 
 ## What happened
 

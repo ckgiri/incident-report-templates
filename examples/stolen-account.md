@@ -2,9 +2,9 @@
 
 > This is a made-up example. Pinecup is an imaginary company of five people that sells mugs online.
 
-**Written by:** Owner
-**Who may read this:** Owner, developer, our lawyer
-**Is it over?** Yes
+- **Written by:** Owner
+- **Who may read this:** Owner, developer, our lawyer
+- **Is it over?** Yes
 
 ## What we know
 

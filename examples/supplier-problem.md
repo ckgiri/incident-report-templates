@@ -2,10 +2,10 @@
 
 > This is a made-up example. Pinecup is an imaginary company of five people that sells mugs online.
 
-**Date of the problem:** Thursday, 8 October
-**Written by:** Customer support
-**Checked by:** Developer
-**Is it fixed?** Yes
+- **Date of the problem:** Thursday, 8 October
+- **Written by:** Customer support
+- **Checked by:** Developer
+- **Is it fixed?** Yes
 
 ## The short version
 
@@ -31,8 +31,8 @@ All times are London time.
 | 14:45 | The emails go out again. All 88 arrive by 15:10. |
 | 16:00 | We found the 12 double orders and wrote to those customers. |
 
-**From start to finding out:** 50 minutes
-**From start to fixed:** 4 hours and 30 minutes
+- **From start to finding out:** 50 minutes
+- **From start to fixed:** 4 hours and 30 minutes
 
 ## Why it happened
 

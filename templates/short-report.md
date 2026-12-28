@@ -1,10 +1,10 @@
 # Short report: [what happened, in a few words]
 
-Use this for small problems. It takes about 10 minutes.
+Use this for small problems. It takes about 10 minutes. [See a finished one](../examples/near-miss.md).
 
-**Date:** [day, month, year]
-**Written by:** [name]
-**Is it fixed?** [yes / no / partly]
+- **Date:** [day, month, year]
+- **Written by:** [name]
+- **Is it fixed?** [yes / no / partly]
 
 ## What happened
 

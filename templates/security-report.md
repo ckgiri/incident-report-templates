@@ -1,14 +1,14 @@
 # Security report: [what happened, in a few words]
 
-Use this when someone may have seen, taken or changed something they should not have.
+Use this when someone may have seen, taken or changed something they should not have. [See a finished one](../examples/stolen-account.md).
 
 **Start this report on the first day.** Some laws give you only hours or days to tell the authorities. Ask a lawyer or a data protection expert early.
 
 **Keep this report private.** Do not write passwords, keys or customer details in it.
 
-**Written by:** [name]
-**Who may read this:** [names]
-**Is it over?** [yes / no / we do not know]
+- **Written by:** [name]
+- **Who may read this:** [names]
+- **Is it over?** [yes / no / we do not know]
 
 ## What we know
 

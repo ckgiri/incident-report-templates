@@ -13,7 +13,7 @@
 
 <p align="center">
 
-[Templates](#pick-a-template) · [Examples](#see-how-others-would-write-it) · [While it is broken](#while-it-is-still-broken) · [How to write it](#how-to-write-a-good-one) · [Questions](#questions-people-ask) · [References](#references)
+[Start here](#start-here-five-questions) · [Templates](#pick-a-template) · [Examples](#see-how-others-would-write-it) · [While it is broken](#while-it-is-still-broken) · [How to write it](#how-to-write-a-good-one) · [Questions](#questions-people-ask) · [References](#references)
 
 </p>
 
@@ -25,19 +25,41 @@ Then it happens again three months later, and nobody remembers what you did the 
 
 An **incident report** prevents that. It is a short page that says what broke, why, and what you will change. Big companies often call it a "postmortem".
 
-You do not need a big company to write one. You need one page and about half an hour.
+You do not need a big company to write one. You need five short answers.
+
+## Start here: five questions
+
+In a hurry? Copy these five questions into an email or a team chat and answer each one in a sentence or two. For a small problem, that is a complete report.
+
+```text
+1. What broke, and when?
+2. Who noticed, and what could they not do?
+3. How did we fix it, and when?
+4. Why did it happen?
+5. What will we change, who does it, and by when?
+```
+
+Here is what that looks like:
+
+> 1. The contact form stopped working on Monday at 9:00.
+> 2. A customer called us at 11:00. Nobody could send us a message until we fixed it.
+> 3. We switched the form back to the old version at 11:20.
+> 4. We changed the form on Monday and did not send a test message.
+> 5. Priya will add "send a test message" to our checklist by Friday.
 
 ## Pick a template
 
-| What happened | Use this | Time |
-|---|---|---|
-| A small problem, quickly fixed | [Short report](templates/short-report.md) | 10 minutes |
-| Many people noticed, or you lost money or data | [Full report](templates/full-report.md) | 30 to 60 minutes |
-| It is still broken, and people are asking | [Messages to send now](templates/live-updates.md) | 2 minutes each |
-| It is fixed, and customers should know | [Email to customers](templates/customer-email.md) | 15 minutes |
-| Someone got in, or private data got out | [Security report](templates/security-report.md) | Start on the first day |
+For anything bigger, use one of these. The Word files also open in Google Docs.
 
-**To use one:** open it, press the copy button at the top right, and paste it into any document. Replace everything in [brackets], and delete what you do not need.
+| What happened | Read it here | Download | Time |
+|---|---|---|---|
+| A small problem, quickly fixed | [Short report](templates/short-report.md) | [Word](https://github.com/ckgiri/incident-report-templates/raw/main/word/short-report.docx) | 10 minutes |
+| Many people noticed, or you lost money or data | [Full report](templates/full-report.md) | [Word](https://github.com/ckgiri/incident-report-templates/raw/main/word/full-report.docx) | 30 to 60 minutes |
+| It is still broken, and people are asking | [Messages to send now](templates/live-updates.md) | [Word](https://github.com/ckgiri/incident-report-templates/raw/main/word/live-updates.docx) | 2 minutes each |
+| It is fixed, and customers should know | [Email to customers](templates/customer-email.md) | [Word](https://github.com/ckgiri/incident-report-templates/raw/main/word/customer-email.docx) | 15 minutes |
+| Someone got in, or private data got out | [Security report](templates/security-report.md) | [Word](https://github.com/ckgiri/incident-report-templates/raw/main/word/security-report.docx) | Start on the first day |
+
+**To use one:** download the Word file, replace the yellow parts in [brackets], and delete what you do not need. Not sure which one? Take the short report. You can always add more later.
 
 ## See how others would write it
 

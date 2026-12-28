@@ -1,11 +1,11 @@
 # Report: [what happened, in a few words]
 
-Use this for bigger problems: many people noticed, money or data was lost, or it has happened before.
+Use this for bigger problems: many people noticed, money or data was lost, or it has happened before. [See a finished one](../examples/website-down.md).
 
-**Date of the problem:** [day, month, year]
-**Written by:** [name]
-**Checked by:** [name of someone who was there]
-**Is it fixed?** [yes / no / partly]
+- **Date of the problem:** [day, month, year]
+- **Written by:** [name]
+- **Checked by:** [name of someone who was there]
+- **Is it fixed?** [yes / no / partly]
 
 ## The short version
 
@@ -30,8 +30,8 @@ Write down facts only. Say which time zone you use.
 | [00:00] | [The problem is fixed] |
 | [00:00] | [You checked that it is really fixed] |
 
-**From start to finding out:** [minutes]
-**From start to fixed:** [minutes]
+- **From start to finding out:** [minutes]
+- **From start to fixed:** [minutes]
 
 ## Why it happened
 
