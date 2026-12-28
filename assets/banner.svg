@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Incident Report Templates. What to write after something breaks." font-family="'Segoe UI', Arial, Helvetica, sans-serif">
+<rect width="1200" height="360" rx="16" fill="#12343b"/>
+<text x="60" y="140" font-size="56" font-weight="700" fill="#fff">Incident Report</text><text x="60" y="206" font-size="56" font-weight="700" fill="#fff">Templates</text>
+<text x="60" y="262" font-size="24" fill="#bfd8dc">What to write after something breaks</text>
+<g transform="translate(720 55) scale(1)"><rect width="400" height="250" rx="14" fill="#fff"/>
+<rect x="28" y="28" width="104" height="30" rx="15" fill="#d8f3e3"/><text x="80" y="49" font-size="17" font-weight="700" fill="#14724a" text-anchor="middle">FIXED</text>
+<text x="28" y="98" font-size="22" font-weight="700" fill="#12343b">What happened</text><rect x="28" y="110" width="300" height="9" rx="4.5" fill="#d5dfe1"/>
+<text x="28" y="153" font-size="22" font-weight="700" fill="#12343b">Why</text><rect x="28" y="165" width="240" height="9" rx="4.5" fill="#d5dfe1"/>
+<text x="28" y="208" font-size="22" font-weight="700" fill="#12343b">What we will change</text><rect x="28" y="220" width="330" height="9" rx="4.5" fill="#ffc46b"/></g>
+</svg>
